@@ -16,13 +16,13 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Setup Android
-        uses: android-actions/setup-android@v3
+      
+        
       - name: Install Capacitor
         run: |
           npm init -y
           npm install @capacitor/core @capacitor/android
-          npm install -D @capacitor/cli
+          npm intall -D @capacitor/cli
           npx cap init VeggieMerge com.afsa.veggiemerge --web-dir=.
           npx cap add android
           npx cap sync
